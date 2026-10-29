@@ -1,0 +1,29 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.env.*
+!.env.example
+.venv
+env/
+venv/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+
+# Testing & coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Runtime data & temp downloads
+*.mp4
+*.m4a
+*.webm
+data/downloads/
+data/cache/

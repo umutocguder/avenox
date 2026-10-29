@@ -1,0 +1,802 @@
+[
+  {
+    "id": "FqsAALrRhj4",
+    "title": "Can't Make Money With AI? Watch This.",
+    "url": "https://www.youtube.com/watch?v=FqsAALrRhj4",
+    "duration": "1:02:41",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "uK1gJEMwwnk",
+    "title": "Reverse Engineering with Uncensored AI (REA) | DeepSeek + GLM",
+    "url": "https://www.youtube.com/watch?v=uK1gJEMwwnk",
+    "duration": "9:06",
+    "category": "Reverse Engineering AI (REA)",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "ycnxudvQSWI",
+    "title": "If I Were Starting from Scratch with Hermes Agent Today, This Is How I Would Begin",
+    "url": "https://www.youtube.com/watch?v=ycnxudvQSWI",
+    "duration": "29:39",
+    "category": "Hermes Agent & Ecosystem",
+    "status": "HIGHLIGHTED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "18roDnnH6q8",
+    "title": "How to Use REA? A Step-by-Step Guide to Reverse Engineering",
+    "url": "https://www.youtube.com/watch?v=18roDnnH6q8",
+    "duration": "8:48",
+    "category": "Reverse Engineering AI (REA)",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "l6IaGFYYtyU",
+    "title": "İNTERNETTE BAŞIBOŞ BİR YAPAY ZEKA SÜRÜSÜ BULDULAR - Yapay Zeka Gündemi",
+    "url": "https://www.youtube.com/watch?v=l6IaGFYYtyU",
+    "duration": "35:59",
+    "category": "Autonomous Agent Squads",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "pAVXkb2znrA",
+    "title": "I Compared the Most Powerful Models. The Winner Isn't a Single Model, but a Duo.",
+    "url": "https://www.youtube.com/watch?v=pAVXkb2znrA",
+    "duration": "14:47",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "tW7vj1jQfzM",
+    "title": "Reverse Engineering Is Now in Everyone's Hands (REA)",
+    "url": "https://www.youtube.com/watch?v=tW7vj1jQfzM",
+    "duration": "13:33",
+    "category": "Reverse Engineering AI (REA)",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "x7NLrVULsxs",
+    "title": "GEMINI 4 Argon Is Here! Is It As Good As They Say?",
+    "url": "https://www.youtube.com/watch?v=x7NLrVULsxs",
+    "duration": "13:51",
+    "category": "Google Gemini & Argon",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "eq8xqulIPFA",
+    "title": "Any App Can Now Be Cloned in the Age of AI: Reverse Engineering",
+    "url": "https://www.youtube.com/watch?v=eq8xqulIPFA",
+    "duration": "13:23",
+    "category": "Reverse Engineering AI (REA)",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "xEIFuzDWSik",
+    "title": "WHY IS GEMINI 4 ARGON NOT OPENING? - AI News",
+    "url": "https://www.youtube.com/watch?v=xEIFuzDWSik",
+    "duration": "37:01",
+    "category": "Google Gemini & Argon",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "h2Ff1GjpRlY",
+    "title": "Haiku 3.5: The Cheapest Claude Model. But There's a Problem.",
+    "url": "https://www.youtube.com/watch?v=h2Ff1GjpRlY",
+    "duration": "22:12",
+    "category": "Claude Code & Anthropic Models",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "Iy8x1GM49Qc",
+    "title": "Is Claude Draining Your Limit, or Is It Your Effort Setting?",
+    "url": "https://www.youtube.com/watch?v=Iy8x1GM49Qc",
+    "duration": "22:01",
+    "category": "Claude Code & Anthropic Models",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "i_KHwrmn3JA",
+    "title": "The Problem Isn't Your Prompt. It's What the Model Can't See.",
+    "url": "https://www.youtube.com/watch?v=i_KHwrmn3JA",
+    "duration": "11:45",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "PXbg6xw652A",
+    "title": "Opus 5.5 Edited This Video",
+    "url": "https://www.youtube.com/watch?v=PXbg6xw652A",
+    "duration": "6:04",
+    "category": "Claude Code & Anthropic Models",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "5LLLxHxkCnI",
+    "title": "Anthropic and OpenAI Issued a Warning. I'm Rewriting My Skills One by One.",
+    "url": "https://www.youtube.com/watch?v=5LLLxHxkCnI",
+    "duration": "11:39",
+    "category": "Claude Code & Anthropic Models",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "oJ-1EAhoEEQ",
+    "title": "OPUS 5.5 İLE İLK MOBİL UYGULAMAMI YAPTIM (MVP)",
+    "url": "https://www.youtube.com/watch?v=oJ-1EAhoEEQ",
+    "duration": "15:17",
+    "category": "Claude Code & Anthropic Models",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "M1O1ZmKzAOg",
+    "title": "SONNET 5.5 SHOULDN'T BE THIS GOOD",
+    "url": "https://www.youtube.com/watch?v=M1O1ZmKzAOg",
+    "duration": "11:34",
+    "category": "Claude Code & Anthropic Models",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "_vGAsCqhUr4",
+    "title": "Has Opus 5.5 Become a Motion Designer?",
+    "url": "https://www.youtube.com/watch?v=_vGAsCqhUr4",
+    "duration": "8:50",
+    "category": "Claude Code & Anthropic Models",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "MFqtKpzttGA",
+    "title": "I Built My Own AI Team. I Don't Write Code.",
+    "url": "https://www.youtube.com/watch?v=MFqtKpzttGA",
+    "duration": "32:58",
+    "category": "Autonomous Agent Squads",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "0kaMdBwQCQI",
+    "title": "This Secret Model Is Free, But Whose Is It?",
+    "url": "https://www.youtube.com/watch?v=0kaMdBwQCQI",
+    "duration": "8:17",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "s5z8ec_nJow",
+    "title": "I Pushed Kimi to the Limit: What Can an Open Source Model Really Do?",
+    "url": "https://www.youtube.com/watch?v=s5z8ec_nJow",
+    "duration": "18:28",
+    "category": "Reverse Engineering AI (REA)",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "46N84A3q3sU",
+    "title": "I Had Opus 5.5 and GPT-6 Sol Run the Same Simulations. The Results Are Very Different.",
+    "url": "https://www.youtube.com/watch?v=46N84A3q3sU",
+    "duration": "16:34",
+    "category": "Claude Code & Anthropic Models",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "cT-52mKI8I4",
+    "title": "If I Were Starting Claude Code from Scratch Today, This Is How I Would Do It",
+    "url": "https://www.youtube.com/watch?v=cT-52mKI8I4",
+    "duration": "25:23",
+    "category": "Claude Code & Anthropic Models",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "EY_ta3P9fQc",
+    "title": "I Updated My Second Brain with Jev",
+    "url": "https://www.youtube.com/watch?v=EY_ta3P9fQc",
+    "duration": "10:49",
+    "category": "Second Brain & Autonomous Memory",
+    "status": "HIGHLIGHTED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "-r1PPCvjEI0",
+    "title": "It Doesn't Have to Be Slop: Making Presentations with GPT Astra",
+    "url": "https://www.youtube.com/watch?v=-r1PPCvjEI0",
+    "duration": "9:25",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "0f4TJMg7jLA",
+    "title": "Why Is This New AI So Different? | JEA",
+    "url": "https://www.youtube.com/watch?v=0f4TJMg7jLA",
+    "duration": "15:56",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "884c8bDYyBM",
+    "title": "I Got Fable and Astra Working Together in the Same Project",
+    "url": "https://www.youtube.com/watch?v=884c8bDYyBM",
+    "duration": "37:43",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "TKu1qZW-JTo",
+    "title": "0917 AUDIO ENHANCED",
+    "url": "https://www.youtube.com/watch?v=TKu1qZW-JTo",
+    "duration": "11:31",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "NpzqWvKR_iw",
+    "title": "This AI Doesn't Start Every Conversation From Scratch",
+    "url": "https://www.youtube.com/watch?v=NpzqWvKR_iw",
+    "duration": "12:49",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "ThEmLQyMTpA",
+    "title": "If I Were Starting from Scratch with Codex Today, This Is How I Would Do It",
+    "url": "https://www.youtube.com/watch?v=ThEmLQyMTpA",
+    "duration": "18:47",
+    "category": "OpenAI Codex & Skills",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "9wl4sYHueK4",
+    "title": "Can GPT Astra also create games? I tried it myself.",
+    "url": "https://www.youtube.com/watch?v=9wl4sYHueK4",
+    "duration": "6:52",
+    "category": "Reverse Engineering AI (REA)",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "bibWty61WzA",
+    "title": "Will AI Destroy Us, or Are We Being Deceived?",
+    "url": "https://www.youtube.com/watch?v=bibWty61WzA",
+    "duration": "12:30",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "djlec83pVoU",
+    "title": "I Re-ranked AI Models. The Top Has Changed.",
+    "url": "https://www.youtube.com/watch?v=djlec83pVoU",
+    "duration": "20:36",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "PUtaB4uYvvA",
+    "title": "How I Use GPT Astra: Create Your Own Skill",
+    "url": "https://www.youtube.com/watch?v=PUtaB4uYvvA",
+    "duration": "13:45",
+    "category": "Reverse Engineering AI (REA)",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "Ge0KN2VlgkY",
+    "title": "I Didn't Film This Video. But I'm the Character in It.",
+    "url": "https://www.youtube.com/watch?v=Ge0KN2VlgkY",
+    "duration": "8:19",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "rszLbohNHd4",
+    "title": "We Are Entering the Age of AGI. I Don't Think Most of Us Are Ready",
+    "url": "https://www.youtube.com/watch?v=rszLbohNHd4",
+    "duration": "12:39",
+    "category": "Reverse Engineering AI (REA)",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "HuwajS7XKVM",
+    "title": "I Described It, GPT Astra Made It in Blender",
+    "url": "https://www.youtube.com/watch?v=HuwajS7XKVM",
+    "duration": "8:29",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "4w0nfzQrL4U",
+    "title": "There Is Something Better Than GPT Astra: Astra Pro",
+    "url": "https://www.youtube.com/watch?v=4w0nfzQrL4U",
+    "duration": "10:01",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "2gqIz6cm9EI",
+    "title": "I Made GPT Astra a Director. Watch the Results",
+    "url": "https://www.youtube.com/watch?v=2gqIz6cm9EI",
+    "duration": "6:54",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "jCCjISAKR8g",
+    "title": "Is GPT Astra Actually AGI? My Verdict After 6 Tests",
+    "url": "https://www.youtube.com/watch?v=jCCjISAKR8g",
+    "duration": "10:44",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "yTccdY5WxjA",
+    "title": "I Gave My AI Its Own Computer, Now It Runs 24/7 (Hermes + VPS)",
+    "url": "https://www.youtube.com/watch?v=yTccdY5WxjA",
+    "duration": "9:01",
+    "category": "Hermes Agent & Ecosystem",
+    "status": "HIGHLIGHTED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "221v8UZ3wLA",
+    "title": "Fable 5.1 Çıktı ve Açık Ara En İyisi (Claude)",
+    "url": "https://www.youtube.com/watch?v=221v8UZ3wLA",
+    "duration": "9:53",
+    "category": "Claude Code & Anthropic Models",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "8G4IN7q4tao",
+    "title": "How I Start My AI Project From Scratch (Claude Code + Codex)",
+    "url": "https://www.youtube.com/watch?v=8G4IN7q4tao",
+    "duration": "18:34",
+    "category": "Claude Code & Anthropic Models",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "AmODkS6GzlY",
+    "title": "The One Lesson Learned from My 1,900 Prompts (Claude + Codex)",
+    "url": "https://www.youtube.com/watch?v=AmODkS6GzlY",
+    "duration": "16:48",
+    "category": "Claude Code & Anthropic Models",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "sRCTOxc4658",
+    "title": "Bu Yapay Zeka 130 Gündür Kendi Hafızasını Kendisi Yazıyor (Claude + Obsidian)",
+    "url": "https://www.youtube.com/watch?v=sRCTOxc4658",
+    "duration": "20:54",
+    "category": "Claude Code & Anthropic Models",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "6jRuCfCiOLA",
+    "title": "Videolarımı Yapan Yapay Zeka Sistemini Paylaşıyorum",
+    "url": "https://www.youtube.com/watch?v=6jRuCfCiOLA",
+    "duration": "12:21",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "WIw1lMIRL3I",
+    "title": "Yapay Zekaya Bugün Başlasaydım Böyle Başlardım",
+    "url": "https://www.youtube.com/watch?v=WIw1lMIRL3I",
+    "duration": "26:49",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "9FA-q_VzsYw",
+    "title": "Yapay Zeka Modellerinin Hepsi Tek Abonelikte | ChatLLM by AbacusAI",
+    "url": "https://www.youtube.com/watch?v=9FA-q_VzsYw",
+    "duration": "19:49",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "4vWlWHDol-g",
+    "title": "Context'i Kendim Doldurmuyorum. Agent'lara Toplatıyorum.",
+    "url": "https://www.youtube.com/watch?v=4vWlWHDol-g",
+    "duration": "9:37",
+    "category": "Autonomous Agent Squads",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "TyG4ylryRfU",
+    "title": "Hermes Agent'ı Böyle Çalıştırıyorum: Workflow'larımı Paylaşıyorum",
+    "url": "https://www.youtube.com/watch?v=TyG4ylryRfU",
+    "duration": "33:27",
+    "category": "Hermes Agent & Ecosystem",
+    "status": "HIGHLIGHTED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "xmMwgggOAmw",
+    "title": "Context Kazandı Demiştim — İşte Context'i Üreten Model: GPT 5.6 Pro",
+    "url": "https://www.youtube.com/watch?v=xmMwgggOAmw",
+    "duration": "15:31",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "1hHOgnmAHlE",
+    "title": "Promptu Uzatmayı Bıraktım. Modele Doğru Bilgiyi Verdim.",
+    "url": "https://www.youtube.com/watch?v=1hHOgnmAHlE",
+    "duration": "18:53",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "gVntzdhstis",
+    "title": "Bedava Lokal AI Yok: KIMI, GLM ve MiniMax Gerçekte Ne Kadar Ucuz?",
+    "url": "https://www.youtube.com/watch?v=gVntzdhstis",
+    "duration": "13:49",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "MHk8390TDjw",
+    "title": "Yapay Zekayı Gece Bırakıyorum. Sabah Neyi Kontrol Ediyorum?",
+    "url": "https://www.youtube.com/watch?v=MHk8390TDjw",
+    "duration": "21:52",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "jwWPKjWP4LU",
+    "title": "Opus 5 Gerçekten Fable Seviyesinde mi?",
+    "url": "https://www.youtube.com/watch?v=jwWPKjWP4LU",
+    "duration": "15:36",
+    "category": "Claude Code & Anthropic Models",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "pIrrFTvhPVs",
+    "title": "Yapay Zekanın Sınırlarını Aslında Ne Tutuyor?",
+    "url": "https://www.youtube.com/watch?v=pIrrFTvhPVs",
+    "duration": "12:42",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "z8r237sMmmQ",
+    "title": "20 Agent Aynı Projede Nasıl Birbirine Girmiyor?",
+    "url": "https://www.youtube.com/watch?v=z8r237sMmmQ",
+    "duration": "1:24:27",
+    "category": "Autonomous Agent Squads",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "9C386jpjnlo",
+    "title": "3 Yıldır Yapay Zeka Kullanıyorum. Keşke Başta Bunları Bilseydim.",
+    "url": "https://www.youtube.com/watch?v=9C386jpjnlo",
+    "duration": "49:20",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "rWE93xcdgC4",
+    "title": "Kimi K3 iyi mi? Evet. Kullanacak mıyım? Hayır.",
+    "url": "https://www.youtube.com/watch?v=rWE93xcdgC4",
+    "duration": "20:37",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "vZ8dZ773nKA",
+    "title": "GLM 5.2 Güzel. Peki Neden Claude’da Kaldım?",
+    "url": "https://www.youtube.com/watch?v=vZ8dZ773nKA",
+    "duration": "23:39",
+    "category": "Claude Code & Anthropic Models",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "yRBnK-HEK3c",
+    "title": "Aynı Görevi Eski ve Yeni 6 Yapay Zekaya Verdim",
+    "url": "https://www.youtube.com/watch?v=yRBnK-HEK3c",
+    "duration": "11:29",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "Oa4uveD-hHM",
+    "title": "Hangi Yapay Zekaya Para Verirdim? Kendi Listemi Yaptım.",
+    "url": "https://www.youtube.com/watch?v=Oa4uveD-hHM",
+    "duration": "26:14",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "ygdPDqsGzEY",
+    "title": "Yapay Zekanın Yazdığı Coin Fabrikasını Gerçekten Çalıştırdım. OMP",
+    "url": "https://www.youtube.com/watch?v=ygdPDqsGzEY",
+    "duration": "38:50",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "8y6v8k7upuk",
+    "title": "GPT-5.6 SOL'un Bu Yaptığı Resmen Şeytan İşi (Medium Modda)",
+    "url": "https://www.youtube.com/watch?v=8y6v8k7upuk",
+    "duration": "3:46",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "ANsBeSfAkPU",
+    "title": "GPT 5.6 Sol’u Tek Promptla Deneyip Geçmeyin.",
+    "url": "https://www.youtube.com/watch?v=ANsBeSfAkPU",
+    "duration": "19:57",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "eE7WZ0_LPCU",
+    "title": "Yapay Zekaya Kızmadan Önce Onun Ne Gördüğüne Bakın",
+    "url": "https://www.youtube.com/watch?v=eE7WZ0_LPCU",
+    "duration": "16:40",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "W6H8h0UL1tM",
+    "title": "5.800 Promptumu Claude'a Verdim. Nerede Yanlış Yaptığımı Sordum.",
+    "url": "https://www.youtube.com/watch?v=W6H8h0UL1tM",
+    "duration": "23:53",
+    "category": "Claude Code & Anthropic Models",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "lJAy_ZEHjek",
+    "title": "Fable 5'e Oyun Yaptırdım. Yapay Zekayla Pazarlığa Tutuştum.",
+    "url": "https://www.youtube.com/watch?v=lJAy_ZEHjek",
+    "duration": "14:25",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "2n84xa99FRY",
+    "title": "Yapay Zekayı Böyle Çalıştırıyorum. Kullandığım Skill'i Paylaşıyorum.",
+    "url": "https://www.youtube.com/watch?v=2n84xa99FRY",
+    "duration": "55:54",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "MrBB1L0LfkU",
+    "title": "Yapay Zekaya Ne İstediğimi Söylüyordum. Bir Şey Eksikmiş.",
+    "url": "https://www.youtube.com/watch?v=MrBB1L0LfkU",
+    "duration": "15:28",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "0tMyfqhuB2M",
+    "title": "Fable 5 Planlıyor, Codex Yapıyor. Ben İkisini Yönetiyorum.",
+    "url": "https://www.youtube.com/watch?v=0tMyfqhuB2M",
+    "duration": "32:07",
+    "category": "OpenAI Codex & Skills",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "aTl3Z5kybvY",
+    "title": "Gezegen Yaptırmak İçin 8 Yapay Zekayı Aynı Masaya Oturttum",
+    "url": "https://www.youtube.com/watch?v=aTl3Z5kybvY",
+    "duration": "5:56",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "PaIMHBSMYyE",
+    "title": "Claude Sonnet 5 İyi. Ben Yine Opus 4.8'i Seçtim.",
+    "url": "https://www.youtube.com/watch?v=PaIMHBSMYyE",
+    "duration": "20:52",
+    "category": "Claude Code & Anthropic Models",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "a-vO-Re4UqY",
+    "title": "Claude’a Kendimi Bir Daha Baştan Anlatmıyorum",
+    "url": "https://www.youtube.com/watch?v=a-vO-Re4UqY",
+    "duration": "11:32",
+    "category": "Claude Code & Anthropic Models",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "qccZGsMQs3A",
+    "title": "Yapay Zeka Yarışının Faturası Neden Bizim Bilgisayara Çıkıyor?",
+    "url": "https://www.youtube.com/watch?v=qccZGsMQs3A",
+    "duration": "11:04",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "ALq57eCRGF8",
+    "title": "Yapay Zeka Güçlenirken Erişimi Kimlere Kalacak?",
+    "url": "https://www.youtube.com/watch?v=ALq57eCRGF8",
+    "duration": "9:07",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "LxiQ9hzvm_Y",
+    "title": "Kurduğumuz Oyun Fabrikası Çalıştı. Şimdi Saçma Şeyler Yazıyorum.",
+    "url": "https://www.youtube.com/watch?v=LxiQ9hzvm_Y",
+    "duration": "36:27",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "TREm_35AtB4",
+    "title": "Yapay Zekaya Kod Yazdırdım. Bir Tanesini de Hata Aramaya Koydum.",
+    "url": "https://www.youtube.com/watch?v=TREm_35AtB4",
+    "duration": "31:24",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "J7l5txZ3l9s",
+    "title": "Claude ile Oyun Yapmaya Değil, Oyun Fabrikası Kurmaya Başladım",
+    "url": "https://www.youtube.com/watch?v=J7l5txZ3l9s",
+    "duration": "31:20",
+    "category": "Claude Code & Anthropic Models",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  },
+  {
+    "id": "INo2BTNzZw0",
+    "title": "Aynı Yapay Zekadan Neden Bu Kadar Farklı Sonuç Alıyoruz?",
+    "url": "https://www.youtube.com/watch?v=INo2BTNzZw0",
+    "duration": "28:13",
+    "category": "AI Engineering & Industry Analysis",
+    "status": "QUEUED",
+    "takeaways": [],
+    "watched_date": null
+  }
+]
