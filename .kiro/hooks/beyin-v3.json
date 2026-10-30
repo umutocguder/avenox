@@ -1,0 +1,42 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Beyin SessionStart",
+      "trigger": "SessionStart",
+      "action": {
+        "type": "command",
+        "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/mycodespaces/avenox/.claude/scripts/beyin_v3_kiro.py --vault /Users/umut/mycodespaces/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --event SessionStart"
+      },
+      "timeout": 10
+    },
+    {
+      "name": "Beyin UserPromptSubmit",
+      "trigger": "UserPromptSubmit",
+      "action": {
+        "type": "command",
+        "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/mycodespaces/avenox/.claude/scripts/beyin_v3_kiro.py --vault /Users/umut/mycodespaces/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --event UserPromptSubmit"
+      },
+      "timeout": 10
+    },
+    {
+      "name": "Beyin PostToolUse",
+      "trigger": "PostToolUse",
+      "action": {
+        "type": "command",
+        "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/mycodespaces/avenox/.claude/scripts/beyin_v3_kiro.py --vault /Users/umut/mycodespaces/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --event PostToolUse"
+      },
+      "timeout": 10,
+      "matcher": "write"
+    },
+    {
+      "name": "Beyin Stop",
+      "trigger": "Stop",
+      "action": {
+        "type": "command",
+        "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/mycodespaces/avenox/.claude/scripts/beyin_v3_kiro.py --vault /Users/umut/mycodespaces/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --event Stop"
+      },
+      "timeout": 10
+    }
+  ]
+}

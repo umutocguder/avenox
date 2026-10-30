@@ -3,17 +3,42 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Environments
+# Security, credentials & secrets
 .env
 .env.*
 !.env.example
+!.env.sample
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.p8
+*.pkcs12
+*credentials*.json
+*service-account*.json
+secrets.json
+secrets.plist
+*.keystore
+id_rsa*
+id_ed25519*
+
+# Environments
 .venv
 env/
 venv/
 
+# Python packages & runtime data
+*.egg-info/
+.beyin-note-write/
+.beyin-runtime.json
+.claude/settings.local.json
+🔮 850-Companion/
+
 # OS files
 .DS_Store
 .DS_Store?
+Thumbs.db
 ._*
 
 # Testing & coverage
@@ -22,6 +47,8 @@ htmlcov/
 .pytest_cache/
 
 # Runtime data & temp downloads
+*.log
+tmp/
 *.mp4
 *.m4a
 *.webm

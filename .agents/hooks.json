@@ -1,0 +1,18 @@
+{
+  "beyin-v3": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/mycodespaces/avenox/.claude/scripts/beyin_v3_hook.py --vault /Users/umut/mycodespaces/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --harness antigravity --event PreInvocation",
+        "timeout": 5
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/mycodespaces/avenox/.claude/scripts/beyin_v3_hook.py --vault /Users/umut/mycodespaces/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --harness antigravity --event Stop",
+        "timeout": 5
+      }
+    ]
+  }
+}

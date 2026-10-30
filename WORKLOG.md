@@ -31,3 +31,29 @@
 
 ### Sıradaki Adımlar
 - Öne çıkan videoların (Hermes Agent rehberi, Jev ile İkinci Beyin, REA reverse engineering) altyazı ve transkriptlerini çekip çıkarımları `ikinci-beyin` hafızasına aktarmak.
+
+## 2026-10-30 10:38 - Avenox Projesine Beyin V3.12.0 Kurulumu
+
+### Görev ve Amaç
+- `avenox.io/beyin.md` kurulum rehberini izleyerek Avenox projesine resmî ikinci beyin entegrasyonunu kurmak ve ilk kişiselleştirme bilgisini geri okuyarak doğrulamak.
+
+### Teknik Kararlar ve Mimari Değişiklikler
+- Resmî `avenoxai/avenoxbeyin` GitHub release paketi `v3.12.0` kullanıldı; ZIP SHA-256 değeri API ve release checksum dosyasıyla eşleşti.
+- Kurulum, resmi `scripts/install_v3.py` ile `/Users/umut/mycodespaces/avenox` içine yapıldı. Var olan proje dosyaları ve notlar korunarak 65 kurulum dosyası yazıldı.
+- `.gitignore` içine kimlik bilgisi kuralları, yerel runtime/companion dışlamaları ve `.beyin-note-write/` eklendi.
+- Kullanıcının tercih ettiği çalışma biçimi Companion `Core.md` dosyasına kaynaklı olarak kaydedildi; `sync` ve `context` ile kaydın geri okuması doğrulandı.
+
+### Etkilenen Dosyalar ve Bileşenler
+- [AGENTS.md](file:///Users/umut/mycodespaces/avenox/AGENTS.md), [.gitignore](file:///Users/umut/mycodespaces/avenox/.gitignore), [Beyin skill](file:///Users/umut/mycodespaces/avenox/.agents/skills/beyin/SKILL.md)
+- `.agents/`, `.claude/`, `.codex/`, `.kiro/`, `.omp/`, `.opencode/` proje adaptörleri ve `beyin.py`
+- [Companion Core.md](file:///Users/umut/mycodespaces/avenox/🔮%20850-Companion/Core.md)
+
+### Mevcut Durum ve Doğrulama
+- Kurulum sonucu `installed`, sürüm `.beyin-version` içinde `3.12.0`; gerekli skill dosyaları mevcut.
+- `python3 beyin.py doctor --human` çalıştı; `Jev` kapalı ve bekleyen iş yok. İstemci güven incelemesi henüz kullanıcı tarafından yapılmalı.
+- `python3 -m unittest discover -s tests -v`: 7/7 test geçti.
+- `preferences` varsayılan `Normal` tüketim profilini gösterdi.
+
+### Sıradaki Adımlar
+- Claude Code/Antigravity proje klasörü güveni ve kurulan hook'lar istemcide kullanıcı tarafından incelenmeli; ardından yeni bir istemci oturumu açılmalı.
+- Yeni oturumda kaydedilen tercih Beyin bağlamından sorularak oturumlar arası yükleme doğrulanmalı. Bu doğrulama henüz yapılmadı.

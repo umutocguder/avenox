@@ -1,0 +1,77 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/mycodespaces/avenox/.claude/scripts/beyin_v3_hook.py --vault /Users/umut/mycodespaces/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --harness codex",
+            "timeout": 5,
+            "commandWindows": "powershell.exe -NoProfile -NonInteractive -EncodedCommand JgAgACcALwBMAGkAYgByAGEAcgB5AC8ARgByAGEAbQBlAHcAbwByAGsAcwAvAFAAeQB0AGgAbwBuAC4AZgByAGEAbQBlAHcAbwByAGsALwBWAGUAcgBzAGkAbwBuAHMALwAzAC4AMQA0AC8AYgBpAG4ALwBwAHkAdABoAG8AbgAzACcAIAAnAC8AVQBzAGUAcgBzAC8AdQBtAHUAdAAvAG0AeQBjAG8AZABlAHMAcABhAGMAZQBzAC8AYQB2AGUAbgBvAHgALwAuAGMAbABhAHUAZABlAC8AcwBjAHIAaQBwAHQAcwAvAGIAZQB5AGkAbgBfAHYAMwBfAGgAbwBvAGsALgBwAHkAJwAgACcALQAtAHYAYQB1AGwAdAAnACAAJwAvAFUAcwBlAHIAcwAvAHUAbQB1AHQALwBtAHkAYwBvAGQAZQBzAHAAYQBjAGUAcwAvAGEAdgBlAG4AbwB4ACcAIAAnAC0ALQBzAHQAYQB0AGUAJwAgACcALwBVAHMAZQByAHMALwB1AG0AdQB0AC8ATABpAGIAcgBhAHIAeQAvAEEAcABwAGwAaQBjAGEAdABpAG8AbgAgAFMAdQBwAHAAbwByAHQALwBiAGUAeQBpAG4ALQB2ADMALwBmADMAOAA2ADIAYgBlADQAOQAyADkAMAA2ADAAMwA0ACcAIAAnAC0ALQBoAGEAcgBuAGUAcwBzACcAIAAnAGMAbwBkAGUAeAAnADsAIABlAHgAaQB0ACAAJABMAEEAUwBUAEUAWABJAFQAQwBPAEQARQA="
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/mycodespaces/avenox/.claude/scripts/beyin_v3_hook.py --vault /Users/umut/mycodespaces/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --harness codex",
+            "timeout": 5,
+            "commandWindows": "powershell.exe -NoProfile -NonInteractive -EncodedCommand JgAgACcALwBMAGkAYgByAGEAcgB5AC8ARgByAGEAbQBlAHcAbwByAGsAcwAvAFAAeQB0AGgAbwBuAC4AZgByAGEAbQBlAHcAbwByAGsALwBWAGUAcgBzAGkAbwBuAHMALwAzAC4AMQA0AC8AYgBpAG4ALwBwAHkAdABoAG8AbgAzACcAIAAnAC8AVQBzAGUAcgBzAC8AdQBtAHUAdAAvAG0AeQBjAG8AZABlAHMAcABhAGMAZQBzAC8AYQB2AGUAbgBvAHgALwAuAGMAbABhAHUAZABlAC8AcwBjAHIAaQBwAHQAcwAvAGIAZQB5AGkAbgBfAHYAMwBfAGgAbwBvAGsALgBwAHkAJwAgACcALQAtAHYAYQB1AGwAdAAnACAAJwAvAFUAcwBlAHIAcwAvAHUAbQB1AHQALwBtAHkAYwBvAGQAZQBzAHAAYQBjAGUAcwAvAGEAdgBlAG4AbwB4ACcAIAAnAC0ALQBzAHQAYQB0AGUAJwAgACcALwBVAHMAZQByAHMALwB1AG0AdQB0AC8ATABpAGIAcgBhAHIAeQAvAEEAcABwAGwAaQBjAGEAdABpAG8AbgAgAFMAdQBwAHAAbwByAHQALwBiAGUAeQBpAG4ALQB2ADMALwBmADMAOAA2ADIAYgBlADQAOQAyADkAMAA2ADAAMwA0ACcAIAAnAC0ALQBoAGEAcgBuAGUAcwBzACcAIAAnAGMAbwBkAGUAeAAnADsAIABlAHgAaQB0ACAAJABMAEEAUwBUAEUAWABJAFQAQwBPAEQARQA="
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/mycodespaces/avenox/.claude/scripts/beyin_v3_hook.py --vault /Users/umut/mycodespaces/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --harness codex",
+            "timeout": 5,
+            "commandWindows": "powershell.exe -NoProfile -NonInteractive -EncodedCommand JgAgACcALwBMAGkAYgByAGEAcgB5AC8ARgByAGEAbQBlAHcAbwByAGsAcwAvAFAAeQB0AGgAbwBuAC4AZgByAGEAbQBlAHcAbwByAGsALwBWAGUAcgBzAGkAbwBuAHMALwAzAC4AMQA0AC8AYgBpAG4ALwBwAHkAdABoAG8AbgAzACcAIAAnAC8AVQBzAGUAcgBzAC8AdQBtAHUAdAAvAG0AeQBjAG8AZABlAHMAcABhAGMAZQBzAC8AYQB2AGUAbgBvAHgALwAuAGMAbABhAHUAZABlAC8AcwBjAHIAaQBwAHQAcwAvAGIAZQB5AGkAbgBfAHYAMwBfAGgAbwBvAGsALgBwAHkAJwAgACcALQAtAHYAYQB1AGwAdAAnACAAJwAvAFUAcwBlAHIAcwAvAHUAbQB1AHQALwBtAHkAYwBvAGQAZQBzAHAAYQBjAGUAcwAvAGEAdgBlAG4AbwB4ACcAIAAnAC0ALQBzAHQAYQB0AGUAJwAgACcALwBVAHMAZQByAHMALwB1AG0AdQB0AC8ATABpAGIAcgBhAHIAeQAvAEEAcABwAGwAaQBjAGEAdABpAG8AbgAgAFMAdQBwAHAAbwByAHQALwBiAGUAeQBpAG4ALQB2ADMALwBmADMAOAA2ADIAYgBlADQAOQAyADkAMAA2ADAAMwA0ACcAIAAnAC0ALQBoAGEAcgBuAGUAcwBzACcAIAAnAGMAbwBkAGUAeAAnADsAIABlAHgAaQB0ACAAJABMAEEAUwBUAEUAWABJAFQAQwBPAEQARQA="
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/mycodespaces/avenox/.claude/scripts/beyin_v3_hook.py --vault /Users/umut/mycodespaces/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --harness codex",
+            "timeout": 5,
+            "commandWindows": "powershell.exe -NoProfile -NonInteractive -EncodedCommand JgAgACcALwBMAGkAYgByAGEAcgB5AC8ARgByAGEAbQBlAHcAbwByAGsAcwAvAFAAeQB0AGgAbwBuAC4AZgByAGEAbQBlAHcAbwByAGsALwBWAGUAcgBzAGkAbwBuAHMALwAzAC4AMQA0AC8AYgBpAG4ALwBwAHkAdABoAG8AbgAzACcAIAAnAC8AVQBzAGUAcgBzAC8AdQBtAHUAdAAvAG0AeQBjAG8AZABlAHMAcABhAGMAZQBzAC8AYQB2AGUAbgBvAHgALwAuAGMAbABhAHUAZABlAC8AcwBjAHIAaQBwAHQAcwAvAGIAZQB5AGkAbgBfAHYAMwBfAGgAbwBvAGsALgBwAHkAJwAgACcALQAtAHYAYQB1AGwAdAAnACAAJwAvAFUAcwBlAHIAcwAvAHUAbQB1AHQALwBtAHkAYwBvAGQAZQBzAHAAYQBjAGUAcwAvAGEAdgBlAG4AbwB4ACcAIAAnAC0ALQBzAHQAYQB0AGUAJwAgACcALwBVAHMAZQByAHMALwB1AG0AdQB0AC8ATABpAGIAcgBhAHIAeQAvAEEAcABwAGwAaQBjAGEAdABpAG8AbgAgAFMAdQBwAHAAbwByAHQALwBiAGUAeQBpAG4ALQB2ADMALwBmADMAOAA2ADIAYgBlADQAOQAyADkAMAA2ADAAMwA0ACcAIAAnAC0ALQBoAGEAcgBuAGUAcwBzACcAIAAnAGMAbwBkAGUAeAAnADsAIABlAHgAaQB0ACAAJABMAEEAUwBUAEUAWABJAFQAQwBPAEQARQA="
+          }
+        ],
+        "matcher": "Edit|Write|apply_patch|MultiEdit|NotebookEdit"
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/mycodespaces/avenox/.claude/scripts/beyin_v3_hook.py --vault /Users/umut/mycodespaces/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --harness codex",
+            "timeout": 5,
+            "commandWindows": "powershell.exe -NoProfile -NonInteractive -EncodedCommand JgAgACcALwBMAGkAYgByAGEAcgB5AC8ARgByAGEAbQBlAHcAbwByAGsAcwAvAFAAeQB0AGgAbwBuAC4AZgByAGEAbQBlAHcAbwByAGsALwBWAGUAcgBzAGkAbwBuAHMALwAzAC4AMQA0AC8AYgBpAG4ALwBwAHkAdABoAG8AbgAzACcAIAAnAC8AVQBzAGUAcgBzAC8AdQBtAHUAdAAvAG0AeQBjAG8AZABlAHMAcABhAGMAZQBzAC8AYQB2AGUAbgBvAHgALwAuAGMAbABhAHUAZABlAC8AcwBjAHIAaQBwAHQAcwAvAGIAZQB5AGkAbgBfAHYAMwBfAGgAbwBvAGsALgBwAHkAJwAgACcALQAtAHYAYQB1AGwAdAAnACAAJwAvAFUAcwBlAHIAcwAvAHUAbQB1AHQALwBtAHkAYwBvAGQAZQBzAHAAYQBjAGUAcwAvAGEAdgBlAG4AbwB4ACcAIAAnAC0ALQBzAHQAYQB0AGUAJwAgACcALwBVAHMAZQByAHMALwB1AG0AdQB0AC8ATABpAGIAcgBhAHIAeQAvAEEAcABwAGwAaQBjAGEAdABpAG8AbgAgAFMAdQBwAHAAbwByAHQALwBiAGUAeQBpAG4ALQB2ADMALwBmADMAOAA2ADIAYgBlADQAOQAyADkAMAA2ADAAMwA0ACcAIAAnAC0ALQBoAGEAcgBuAGUAcwBzACcAIAAnAGMAbwBkAGUAeAAnADsAIABlAHgAaQB0ACAAJABMAEEAUwBUAEUAWABJAFQAQwBPAEQARQA="
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/mycodespaces/avenox/.claude/scripts/beyin_v3_hook.py --vault /Users/umut/mycodespaces/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --harness codex",
+            "timeout": 3,
+            "commandWindows": "powershell.exe -NoProfile -NonInteractive -EncodedCommand JgAgACcALwBMAGkAYgByAGEAcgB5AC8ARgByAGEAbQBlAHcAbwByAGsAcwAvAFAAeQB0AGgAbwBuAC4AZgByAGEAbQBlAHcAbwByAGsALwBWAGUAcgBzAGkAbwBuAHMALwAzAC4AMQA0AC8AYgBpAG4ALwBwAHkAdABoAG8AbgAzACcAIAAnAC8AVQBzAGUAcgBzAC8AdQBtAHUAdAAvAG0AeQBjAG8AZABlAHMAcABhAGMAZQBzAC8AYQB2AGUAbgBvAHgALwAuAGMAbABhAHUAZABlAC8AcwBjAHIAaQBwAHQAcwAvAGIAZQB5AGkAbgBfAHYAMwBfAGgAbwBvAGsALgBwAHkAJwAgACcALQAtAHYAYQB1AGwAdAAnACAAJwAvAFUAcwBlAHIAcwAvAHUAbQB1AHQALwBtAHkAYwBvAGQAZQBzAHAAYQBjAGUAcwAvAGEAdgBlAG4AbwB4ACcAIAAnAC0ALQBzAHQAYQB0AGUAJwAgACcALwBVAHMAZQByAHMALwB1AG0AdQB0AC8ATABpAGIAcgBhAHIAeQAvAEEAcABwAGwAaQBjAGEAdABpAG8AbgAgAFMAdQBwAHAAbwByAHQALwBiAGUAeQBpAG4ALQB2ADMALwBmADMAOAA2ADIAYgBlADQAOQAyADkAMAA2ADAAMwA0ACcAIAAnAC0ALQBoAGEAcgBuAGUAcwBzACcAIAAnAGMAbwBkAGUAeAAnADsAIABlAHgAaQB0ACAAJABMAEEAUwBUAEUAWABJAFQAQwBPAEQARQA="
+          }
+        ]
+      }
+    ]
+  }
+}
