@@ -54,3 +54,6 @@ tmp/
 *.webm
 data/downloads/
 data/cache/
+
+# graphify generated knowledge graph
+graphify-out/
