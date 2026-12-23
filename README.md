@@ -10,24 +10,13 @@
 
 **Autonomous Video Radar, AI Agent Intelligence & Learning Hub for @Avenoxai**
 
-[![Channel](https://img.shields.io/badge/YouTube-@Avenoxai-red.svg?style=flat-square)](https://www.youtube.com/@Avenoxai)
-[![Catalog](https://img.shields.io/badge/Catalog-80%20Videos%20Indexed-emerald.svg?style=flat-square)](#)
-[![Tests](https://img.shields.io/badge/Tests-7%2F7%20Passing%20(100%25)-brightgreen.svg?style=flat-square)](#)
-[![Architecture](https://img.shields.io/badge/Architecture-Modular%20Radar-purple.svg?style=flat-square)](#)
-[![Brand](https://img.shields.io/badge/Brand-11Hopem-ff69b4.svg?style=flat-square)](https://11hopem.com)
-[![License](https://img.shields.io/badge/License-Proprietary-orange.svg?style=flat-square)](#)
-
 </div>
 
 ---
 
 ## 1. Project Registry & Identification
-- **Project Name:** Avenox (`avenox`)
 - **Target Channel:** [Avenox AI (@Avenoxai)](https://www.youtube.com/@Avenoxai)
 - **Repository:** [`https://github.com/umutocguder/avenox`](https://github.com/umutocguder/avenox) (Private)
-- **Local Directory:** `/Users/umut/mycodespaces/avenox`
-- **Antigravity IDE Project ID:** `c169c8d2-a090-4ba9-8dac-24f101afd559`
-- **Author & Engineering:** [11Hopem](https://11hopem.com) (`Umut Öçgüder <umutocgdr@gmail.com>`)
 
 ---
 
@@ -41,35 +30,7 @@ Avenox is an automated intelligence hub built specifically to track, study, and 
 
 ---
 
-## 3. Directory Layout
-```
-/Users/umut/mycodespaces/avenox/
-├── AGENTS.md                  # Comprehensive AI agent directives
-├── CLAUDE.md                  # Claude Code agent pointer (@AGENTS.md)
-├── WORKLOG.md                 # AI Handoff Ready development history
-├── README.md                  # Complete project documentation & registry
-├── SYLLABUS.md                # Categorized breakdown of all 80 videos
-├── .gitignore                 # Strict repository hygiene
-├── .github/
-│   └── workflows/
-│       └── ci-cd.yml          # Automated CI pipeline
-├── assets/
-│   └── images/
-│       ├── logo.svg           # High-aesthetic vector logo
-│       └── favicon.svg        # Scalable application favicon
-├── src/
-│   ├── __init__.py
-│   └── radar.py               # Video catalog manager, filter, and study exporter
-├── tests/
-│   └── test_radar.py          # Automated unit test suite (7/7 passed)
-├── scripts/                   # Download & extraction helper scripts
-└── data/
-    └── videos.json            # 80 indexed channel videos with metadata
-```
-
----
-
-## 4. Key CLI Commands
+## 3. Key CLI Commands
 
 ### View Catalog Metrics
 ```bash
@@ -95,7 +56,7 @@ python3 -m unittest discover -s tests -v
 
 ---
 
-## 5. High-Priority Study Roadmap
+## 4. High-Priority Study Roadmap
 
 | Status | Video Title | Duration | Topic | Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -107,8 +68,7 @@ python3 -m unittest discover -s tests -v
 
 ---
 
-## 6. Attribution & Legal
+## 5. Attribution & Legal
 
 Created by **[11Hopem](https://11hopem.com)**  
-Copyright (c) 2026 11Hopem. All rights reserved.  
-Licensed under 11Hopem Proprietary License.
+Copyright (c) 2026 11Hopem. All rights reserved.
