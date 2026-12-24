@@ -7,7 +7,7 @@ import { isAbsolute, join, resolve } from "node:path"
 // matches. VAULT and PYTHON are pinned at install time; BEYIN_VAULT/BEYIN_PYTHON
 // override them like the Hermes shim does.
 const PYTHON = process.env.BEYIN_PYTHON || "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3"
-const VAULT = process.env.BEYIN_VAULT || "/Users/umut/mycodespaces/avenox"
+const VAULT = process.env.BEYIN_VAULT || "/Users/umut/Job/archived/avenox"
 const HOOK = join(VAULT, ".claude", "scripts", "beyin_v3_hook.py")
 const WRITE_TOOLS = new Set(["edit", "write", "ast_edit"])
 const TIMEOUT = 6000

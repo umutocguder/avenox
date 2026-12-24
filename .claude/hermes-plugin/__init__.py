@@ -2,7 +2,7 @@
 import importlib.util, os
 from pathlib import Path
 
-VAULT = Path(os.environ.get('BEYIN_VAULT') or '/Users/umut/mycodespaces/avenox')
+VAULT = Path(os.environ.get('BEYIN_VAULT') or '/Users/umut/Job/archived/avenox')
 
 
 def register(ctx):

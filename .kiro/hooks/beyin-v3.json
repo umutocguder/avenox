@@ -6,7 +6,7 @@
       "trigger": "SessionStart",
       "action": {
         "type": "command",
-        "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/mycodespaces/avenox/.claude/scripts/beyin_v3_kiro.py --vault /Users/umut/mycodespaces/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --event SessionStart"
+        "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/Job/archived/avenox/.claude/scripts/beyin_v3_kiro.py --vault /Users/umut/Job/archived/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --event SessionStart"
       },
       "timeout": 10
     },
@@ -15,7 +15,7 @@
       "trigger": "UserPromptSubmit",
       "action": {
         "type": "command",
-        "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/mycodespaces/avenox/.claude/scripts/beyin_v3_kiro.py --vault /Users/umut/mycodespaces/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --event UserPromptSubmit"
+        "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/Job/archived/avenox/.claude/scripts/beyin_v3_kiro.py --vault /Users/umut/Job/archived/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --event UserPromptSubmit"
       },
       "timeout": 10
     },
@@ -24,7 +24,7 @@
       "trigger": "PostToolUse",
       "action": {
         "type": "command",
-        "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/mycodespaces/avenox/.claude/scripts/beyin_v3_kiro.py --vault /Users/umut/mycodespaces/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --event PostToolUse"
+        "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/Job/archived/avenox/.claude/scripts/beyin_v3_kiro.py --vault /Users/umut/Job/archived/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --event PostToolUse"
       },
       "timeout": 10,
       "matcher": "write"
@@ -34,7 +34,7 @@
       "trigger": "Stop",
       "action": {
         "type": "command",
-        "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/mycodespaces/avenox/.claude/scripts/beyin_v3_kiro.py --vault /Users/umut/mycodespaces/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --event Stop"
+        "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 /Users/umut/Job/archived/avenox/.claude/scripts/beyin_v3_kiro.py --vault /Users/umut/Job/archived/avenox --state '/Users/umut/Library/Application Support/beyin-v3/f3862be492906034' --event Stop"
       },
       "timeout": 10
     }
